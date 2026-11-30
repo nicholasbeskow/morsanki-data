@@ -2223,15 +2223,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48769095",
           "cards": 214,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L09_Tissue_Repair1&2",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L09_Tissue_Repair1&2"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ada327fb-0cf0-40fe-a226-b4e100e6ecb7"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L09_Tissue_Repair1&2",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L09_Tissue_Repair1&2"
           ]
         },
         {
@@ -2240,15 +2240,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48769129",
           "cards": 6,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L11_Inflammation&Repair_EL",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L11_Inflammation&Repair_EL"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0378b64f-c3c3-4aed-856c-b4f1011fc698"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L11_Inflammation&Repair_EL",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L11_Inflammation&Repair_EL"
           ]
         },
         {
@@ -2257,15 +2257,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48729097",
           "cards": 73,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L10_Lung&Posterior_Mediastinum_EL",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L10_Lung&Posterior_Mediastinum_EL"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=bf8281fd-b5dc-422c-965f-b4f1011fdd9b"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L10_Lung&Posterior_Mediastinum_EL",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L10_Lung&Posterior_Mediastinum_EL"
           ]
         },
         {
@@ -2287,6 +2287,7 @@
           "label": "Pulmonary Circulation",
           "code": "C2T3L07",
           "instructor": "",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48789839",
           "cards": 220,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L02_Pulm_Circulation",
