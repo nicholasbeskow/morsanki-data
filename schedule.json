@@ -2279,6 +2279,7 @@
           "label": "EL: Heart Valve Dysfunction",
           "code": "C2T3L08",
           "instructor": "",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48785505",
           "cards": 104,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L05_Heart_Valve_Dysfxn",
@@ -2341,6 +2342,7 @@
           "label": "Blood Microbiology",
           "code": "C2T3L11",
           "instructor": "",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48784693",
           "cards": 93,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L16_Blood_Micro",
