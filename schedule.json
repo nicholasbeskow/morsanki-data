@@ -2289,15 +2289,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48789839",
           "cards": 220,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L02_Pulm_Circulation",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L02_Pulm_Circulation"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=21358414-609a-486e-aa9e-b4e100e705ef"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L02_Pulm_Circulation",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L02_Pulm_Circulation"
           ]
         },
         {
@@ -2331,6 +2331,7 @@
           "label": "Pulmonary Gas Diffusion & Blood Transport",
           "code": "C2T3L09",
           "instructor": "",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48829469",
           "cards": 187,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L08_Pulm_Gas_Diffusion&Blood_Transport",
@@ -2389,7 +2390,7 @@
           "label": "Microbiology of the Lung",
           "code": "C2T3L13",
           "instructor": "",
-          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731397",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48812371",
           "cards": 119,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L22_Lung_Micro",
