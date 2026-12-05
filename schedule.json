@@ -2457,6 +2457,26 @@
       ]
     },
     {
+      "date": "2026-12-05",
+      "lectures": [
+        {
+          "label": "Imaging Deck",
+          "cards": 270,
+          "optional_unlock": true,
+          "note": "Images from labs + US worksheet for practical",
+          "links": [
+            {
+              "label": "Download here first",
+              "url": "https://usf.box.com/s/iik2iqcelggzl0z5qnphjfdofhacjfhz"
+            }
+          ],
+          "tags": [
+            "imagingc2"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "lectures": [
         {
