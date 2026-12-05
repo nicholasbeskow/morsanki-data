@@ -2306,10 +2306,6 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48785505",
           "cards": 104,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L05_Heart_Valve_Dysfxn",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L05_Heart_Valve_Dysfxn"
-          ],
           "links": [
             {
               "label": "Lecture recording (part 1)",
@@ -2319,6 +2315,10 @@
               "label": "Lecture recording (part 2)",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b6906932-6a05-43b6-9736-b51401193450"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L05_Heart_Valve_Dysfxn",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L05_Heart_Valve_Dysfxn"
           ]
         },
         {
@@ -2343,15 +2343,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48829469",
           "cards": 187,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L08_Pulm_Gas_Diffusion&Blood_Transport",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L08_Pulm_Gas_Diffusion&Blood_Transport"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=093075d9-7262-4113-b220-b4e100e71cfa"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L08_Pulm_Gas_Diffusion&Blood_Transport",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L08_Pulm_Gas_Diffusion&Blood_Transport"
           ]
         },
         {
@@ -2359,15 +2359,15 @@
           "code": "C2T3L10",
           "instructor": "",
           "cards": 61,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L12_Inflammation&Repair_Microscopy",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L12_Inflammation&Repair_Microscopy"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=82f4c2d8-a838-4ac1-ada7-b4f1012015d9"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L12_Inflammation&Repair_Microscopy",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L12_Inflammation&Repair_Microscopy"
           ]
         }
       ]
@@ -2392,15 +2392,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48784693",
           "cards": 93,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L16_Blood_Micro",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L16_Blood_Micro"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a46b0f4b-857f-43ca-9c32-b4e100e7379b"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L16_Blood_Micro",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L16_Blood_Micro"
           ]
         },
         {
@@ -2409,15 +2409,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731393",
           "cards": 84,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L15_Intravascular_Bacterial_Infections",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L15_Intravascular_Bacterial_Infections"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=47a2abcf-db8b-4316-8da3-b4e100e7510f"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L15_Intravascular_Bacterial_Infections",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L15_Intravascular_Bacterial_Infections"
           ]
         },
         {
@@ -2426,15 +2426,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48812371",
           "cards": 119,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L22_Lung_Micro",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L22_Lung_Micro"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e28fbf68-1c99-4c41-ba8a-b4e100e7682f"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L22_Lung_Micro",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L22_Lung_Micro"
           ]
         },
         {
@@ -2443,15 +2443,15 @@
           "instructor": "",
           "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48731399",
           "cards": 119,
-          "tags": [
-            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L23_Bacterial_Infections_Resp_Tract",
-            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L23_Bacterial_Infections_Resp_Tract"
-          ],
           "links": [
             {
               "label": "Lecture recording",
               "url": "https://usfondemand.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d9a09c8c-387b-4d7b-8c20-b4e100e77f6e"
             }
+          ],
+          "tags": [
+            "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L23_Bacterial_Infections_Resp_Tract",
+            "AnkiHub_Optional::Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L23_Bacterial_Infections_Resp_Tract"
           ]
         }
       ]
@@ -2473,6 +2473,7 @@
           "label": "Molecular & Cellular Aspects of Asthma",
           "code": "C2T3L16",
           "instructor": "",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48921097",
           "cards": 114,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L20_Asthma",
