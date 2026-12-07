@@ -2483,6 +2483,7 @@
           "label": "Ventilation-Perfusion Matching",
           "code": "C2T3L15",
           "instructor": "",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48939223",
           "cards": 74,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L13_Ventilation_Perfusion_Matching",
@@ -2493,7 +2494,7 @@
           "label": "Molecular & Cellular Aspects of Asthma",
           "code": "C2T3L16",
           "instructor": "",
-          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48921097",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48937617",
           "cards": 114,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L20_Asthma",
@@ -2535,6 +2536,7 @@
           "label": "Disturbances of Blood Flow",
           "code": "C2T3L18",
           "instructor": "",
+          "slides": "https://usflearn.instructure.com/courses/2138152/modules/items/48938815",
           "cards": 269,
           "tags": [
             "#Morsanki::Year_1::C2_Cardiopulm::Test_3::lectures_co28::L14_Disturbance_Blood_Flow",
